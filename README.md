@@ -4,6 +4,17 @@
 
 This project demonstrates an end-to-end data engineering pipeline that automates data generation, ingestion, transformation, and visualization.
 
+## 📸 Screenshots
+
+## 📊 Power BI Dashboard
+![Dashboard](images/dashboard.png)
+
+## ☁️ BigQuery Tables
+![BigQuery](images/bigquery.png)
+
+## 🏗️ Architecture Diagram
+![Architecture](images/architecture.png)
+
 ## 🧱 Architecture
 
 Python → BigQuery → SQL (ELT) → Power BI Dashboard
